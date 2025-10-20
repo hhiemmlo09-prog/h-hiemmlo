@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Liên hệ - Coffee Nhà Sàn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="index.html">Trang chủ</a> |
+        <a href="gioithieu.html">Giới thiệu</a> |
+        <a href="sanpham.html">Sản phẩm</a> |
+        <a href="lienhe.html">Liên hệ</a>
+<div class="container contact-card">
+  <h2>Liên hệ với chúng tôi</h2>
+
+  <div class="contact-item">
+    <span class="contact-icon">📞</span>
+    <span>Điện thoại: 0123 456 789</span>
+  </div>
+
+  <div class="contact-item">
+    <span class="contact-icon">📧</span>
+    <span>Email: contact@coffeenhasan.vn</span>
+  </div>
+
+  <div class="contact-item">
+    <span class="contact-icon">📍</span>
+    <span>Địa chỉ: 123 Đường lê Duẩn , Phường Eakao , Tp Buôn Ma Thuột </span>
+  </div>
+</div>
+<script>
+  fetch('menu.html').then(res => res.text()).then(data => {
+    document.getElementById('menu').innerHTML = data;
+  });
+</script>
+
+</body>
+</html>

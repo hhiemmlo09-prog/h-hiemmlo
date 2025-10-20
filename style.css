@@ -1,0 +1,199 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #856137;
+  color: #ffffff;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color:#8B4513;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+
+.logo img {
+    height: 60px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.banner {
+    background-color: #e2c2b3;
+    text-align: center;
+    padding: 20px;
+    color: #640f0f;
+    font-size: 1.5em;
+    border-top: 5px solid rgb(168, 129, 78);
+    border-bottom: 5px solid rgb(80, 67, 53);
+}
+
+.banner p {
+    color: rgb(94, 17, 17);
+    font-size: 1.2em;
+}
+
+.featured {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.featured h3 {
+    background-color: #945f34;
+    color: white;
+    padding: 10px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 sản phẩm mỗi hàng */
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.product {
+  background-color: #fdf6e3;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.product p {
+  margin: 10px 0;
+  font-weight: bold;
+  color: #64412e;
+}
+
+.product button {
+  background-color: #184712;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.product button:hover {
+  background-color: #195e08;
+}
+.container h2 {
+  color: #145217;
+  margin-bottom: 20px;
+}
+
+.container p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+contact-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+  animation: fadeInUp 0.7s ease-in-out;
+}
+
+.contact-card h2 {
+  color: #570606;
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.contact-item:hover {
+  transform: translateX(5px);
+}
+
+.contact-icon {
+  font-size: 24px;
+  margin-right: 12px;
+  color: #4CAF50;
+}
+about-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+  animation: fadeInUp 0.7s ease-in-out;
+}
+
+.about-card h2 {
+  color: #2e7d32;
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.about-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 16px;
+}
+
+.about-list li {
+  margin: 10px 0;
+  padding-left: 24px;
+  position: relative;
+}
+
+.about-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #4CAF50;
+  font-weight: bold;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
